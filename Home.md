@@ -84,7 +84,7 @@ To use Impacket for AS-REP Roasting, run the GetNPUsers.py script with the appro
 
 `john --wordlist=<passwords_file> <output>`
 
-TL;DR
+### **TL;DR**
 
 AS-REP Roasting is a potent technique that can be used to exploit the Kerberos protocol. By enabling “Do not require pre-authentication” for a user, an attacker can retrieve password hashes that can be cracked offline. The tools required to perform an AS-REP Roasting attack are readily available, making it an accessible technique for both hackers and security professionals. It is essential to understand the basics of Kerberos and the difference between AS-REP Roasting, Kerberoasting, and Golden Ticket attacks to protect against these types of attacks.
 
